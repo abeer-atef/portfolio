@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-text">DEV</span>
+      <span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-title-wrapper">
+        <p class="hero-greeting">Hello, World </p>
+        <h1 class="hero-title">
+          <span class="name-text glitch" data-text="Abeer Atef">Abeer Atef</span>
+          <span class="divider-bar"> | </span>
+          <span class="role-text">FULL STACK DEVELOPER</span>
+        </h1>
+        <p class="hero-stack-badge">
+          <span class="badge mean">MEAN Stack</span>
+          <span class="badge-amp">&amp;</span>
+          <span class="badge dotnet">.NET Stack</span>
+        </p>
+        <p class="hero-tagline">Building systems that work. Building things that last.</p>
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Let's Talk</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrapper">
+    <div class="photo-outer-ring"></div>
+    <div class="photo-inner-ring"></div>
+    <div class="photo-frame">
+        <div class="photo-placeholder">
+            <img src="./images/abeer.jpeg" alt="Developer Photo">
+            
+            </div>
+    </div>
+    <div class="orbit-dot orbit-dot-1"></div>
+    <div class="orbit-dot orbit-dot-2"></div>
+    <div class="orbit-dot orbit-dot-3"></div>
+    <div class="pulse-ring pulse-ring-1"></div>
+    <div class="pulse-ring pulse-ring-2"></div>
+</div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-card" data-aos="fade-right">
+          <div class="card-glow"></div>
+          <div class="about-quote-mark">"</div>
+          <p class="about-text">
+            For a long time, I wasn't sure what I wanted to do, until I found my way into Computer Science.
+            It was the eye-opener I needed—suddenly, everything clicked. Because I know how hard I worked
+            to get here, I'm not just 'doing a job'; I'm making up for lost time by building things that
+            actually work and last.
+          </p>
+          <p class="about-text">
+            I've spent the last couple of years focusing on problem-solving and a year of hands-on backend
+            work. I've become comfortable working across both MEAN and .NET stacks, always aiming to deliver
+            a product that I'd be happy to show anyone.
+          </p>
+          <p class="about-text about-text-closing">
+            I'm here because I finally found where I belong, and I'm putting everything I have into it.
+          </p>
+          <div class="about-quote-mark close-quote">"</div>
+        </div>
+
+        <div class="about-stats" data-aos="fade-left">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-code"></i></div>
+            <div class="stat-number" data-count="2">0</div>
+            <div class="stat-label">Years Problem Solving</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-server"></i></div>
+            <div class="stat-number" data-count="1">0</div>
+            <div class="stat-label">Year Hands-On Backend</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
+            <div class="stat-number" data-count="2">0</div>
+            <div class="stat-label">Stacks Mastered</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+            <div class="stat-number" data-count="3">0</div>
+            <div class="stat-label">Projects Built</div>
+          </div>
+          <div class="about-terminal">
+            <div class="terminal-bar">
+              <span class="t-dot red"></span>
+              <span class="t-dot yellow"></span>
+              <span class="t-dot green"></span>
+              <span class="t-title">terminal</span>
+            </div>
+            <div class="terminal-body">
+              <p><span class="t-prompt">$</span> <span class="t-cmd" id="terminalText"></span><span class="t-cursor">|</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION SECTION ========== -->
+  <section class="education" id="education">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Edu<span class="highlight">cation</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="education-card" data-aos="fade-up">
+        <div class="edu-glow-line"></div>
+        <div class="edu-icon-wrap">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <div class="edu-content">
+          <h3 class="edu-degree">Bachelor's Degree in Computer Science</h3>
+          <p class="edu-faculty">Faculty of Computers and Information</p>
+          <p class="edu-university">South Valley University</p>
+          <div class="edu-meta">
+            <span class="edu-status ongoing">
+              <i class="fas fa-circle-dot"></i> Ongoing
+            </span>
+            <span class="edu-year">Expected Graduation: 2027</span>
+          </div>
+        </div>
+        <div class="edu-badge">
+          <span>B.Sc CS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Tech <span class="highlight">Skills</span></h2>
+        <div class="section-line"></div>
+        <p class="section-sub">An interconnected ecosystem — MEAN &amp; .NET in harmony</p>
+      </div>
+
+      <div class="skills-network-wrapper">
+        <canvas id="skillsCanvas"></canvas>
+        <div class="skills-grid">
+
+          <!-- Backend -->
+          <div class="skill-category backend">
+            <div class="cat-header">
+              <span class="cat-icon"><i class="fas fa-server"></i></span>
+              <h3>Back-End</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-pill" data-skill="javascript">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS" class="skill-icon-img"/>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-pill" data-skill="typescript">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TS" class="skill-icon-img"/>
+                <span>TypeScript</span>
+              </div>
+              <div class="skill-pill" data-skill="nodejs">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node" class="skill-icon-img"/>
+                <span>Node.js</span>
+              </div>
+              <div class="skill-pill" data-skill="express">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" class="skill-icon-img express-img"/>
+                <span>Express.js</span>
+              </div>
+              <div class="skill-pill" data-skill="api">
+                <i class="fas fa-plug"></i>
+                <span>RESTful APIs</span>
+              </div>
+              <div class="skill-pill" data-skill="auth">
+                <i class="fas fa-shield-halved"></i>
+                <span>Auth &amp; Authorization</span>
+              </div>
+              <div class="skill-pill" data-skill="middleware">
+                <i class="fas fa-filter"></i>
+                <span>Error Handling &amp; Middleware</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="skill-category database">
+            <div class="cat-header">
+              <span class="cat-icon"><i class="fas fa-database"></i></span>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-pill" data-skill="mongodb">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="skill-icon-img"/>
+                <span>MongoDB &amp; Mongoose</span>
+              </div>
+              <div class="skill-pill" data-skill="sql">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL" class="skill-icon-img"/>
+                <span>SQL Databases</span>
+              </div>
+              <div class="skill-pill" data-skill="dbdesign">
+                <i class="fas fa-sitemap"></i>
+                <span>DB Design &amp; Modeling</span>
+              </div>
+              <div class="skill-pill" data-skill="validation">
+                <i class="fas fa-check-double"></i>
+                <span>Data Validation &amp; Indexing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skill-category frontend">
+            <div class="cat-header">
+              <span class="cat-icon"><i class="fas fa-desktop"></i></span>
+              <h3>Front-End</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-pill" data-skill="angular">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular" class="skill-icon-img"/>
+                <span>Angular</span>
+              </div>
+              <div class="skill-pill" data-skill="html">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-icon-img"/>
+                <span>HTML5 &amp; CSS3</span>
+              </div>
+              <div class="skill-pill" data-skill="responsive">
+                <i class="fas fa-mobile-screen"></i>
+                <span>Responsive Design</span>
+              </div>
+              <div class="skill-pill" data-skill="bootstrap">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="skill-icon-img"/>
+                <span>Bootstrap</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Skill Progress Bars -->
+      <div class="skills-bars">
+        <div class="skill-bar-item" data-aos="fade-up">
+          <div class="bar-label"><span>Node.js / Express.js</span><span class="bar-pct">90%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="90" style="--bar-color: #00d4ff;"></div></div>
+        </div>
+        <div class="skill-bar-item" data-aos="fade-up" data-delay="100">
+          <div class="bar-label"><span>MongoDB &amp; Mongoose</span><span class="bar-pct">85%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="85" style="--bar-color: #a855f7;"></div></div>
+        </div>
+        <div class="skill-bar-item" data-aos="fade-up" data-delay="200">
+          <div class="bar-label"><span>TypeScript / JavaScript</span><span class="bar-pct">88%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="88" style="--bar-color: #00d4ff;"></div></div>
+        </div>
+        <div class="skill-bar-item" data-aos="fade-up" data-delay="300">
+          <div class="bar-label"><span>SQL Server / T-SQL</span><span class="bar-pct">82%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="82" style="--bar-color: #a855f7;"></div></div>
+        </div>
+        <div class="skill-bar-item" data-aos="fade-up" data-delay="400">
+          <div class="bar-label"><span>Angular / HTML / CSS</span><span class="bar-pct">78%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="78" style="--bar-color: #00d4ff;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">My <span class="highlight">Services</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" data-aos="fade-up" data-delay="0">
+          <div class="service-glow"></div>
+          <div class="service-icon-wrap">
+            <i class="fas fa-plug-circle-bolt"></i>
+          </div>
+          <h3>API Design &amp; Development</h3>
+          <p>Crafting clean, secure, and scalable RESTful APIs with proper authentication, validation, and error handling pipelines baked in from the ground up.</p>
+          <div class="service-tags">
+            <span>REST</span><span>JWT</span><span>Node.js</span>
+          </div>
+          <div class="service-number">01</div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-delay="150">
+          <div class="service-glow"></div>
+          <div class="service-icon-wrap">
+            <i class="fas fa-layer-group"></i>
+          </div>
+          <h3>Backend Architecture</h3>
+          <p>Designing robust, production-ready backend systems — from database schema and modeling through middleware layers and business logic implementation.</p>
+          <div class="service-tags">
+            <span>MongoDB</span><span>SQL</span><span>Express.js</span>
+          </div>
+          <div class="service-number">02</div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-delay="300">
+          <div class="service-glow"></div>
+          <div class="service-icon-wrap">
+            <i class="fas fa-code-merge"></i>
+          </div>
+          <h3>Full Stack Integration</h3>
+          <p>Bridging front-end Angular interfaces with powerful backends seamlessly, ensuring smooth data flow, responsive UI, and a cohesive user experience end to end.</p>
+          <div class="service-tags">
+            <span>Angular</span><span>MEAN</span><span>.NET</span>
+          </div>
+          <div class="service-number">03</div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-delay="450">
+          <div class="service-glow"></div>
+          <div class="service-icon-wrap">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>Database Design &amp; Optimization</h3>
+          <p>Creating efficient database models, ERDs, and complex SQL procedures including stored procedures, advanced joins, aggregation, and indexing strategies.</p>
+          <div class="service-tags">
+            <span>MongoDB</span><span>SQL Server</span><span>T-SQL</span>
+          </div>
+          <div class="service-number">04</div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-delay="600">
+          <div class="service-glow"></div>
+          <div class="service-icon-wrap">
+            <i class="fas fa-shield-halved"></i>
+          </div>
+          <h3>Auth &amp; Security Implementation</h3>
+          <p>Implementing JWT-based authentication, role-based access control, and secure data handling to protect applications and their users at every layer.</p>
+          <div class="service-tags">
+            <span>JWT</span><span>RBAC</span><span>Middleware</span>
+          </div>
+          <div class="service-number">05</div>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-delay="750">
+          <div class="service-glow"></div>
+          <div class="service-icon-wrap">
+            <i class="fas fa-mobile-screen-button"></i>
+          </div>
+          <h3>Responsive UI Development</h3>
+          <p>Building pixel-perfect, mobile-first frontends with clean semantic HTML, modern CSS, and Bootstrap — ensuring your product looks great on every device.</p>
+          <div class="service-tags">
+            <span>HTML5</span><span>CSS3</span><span>Bootstrap</span>
+          </div>
+          <div class="service-number">06</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- ========== PROJECTS SECTION ========== -->
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- ── Project Card 1 ── -->
+      <div class="project-card" data-aos="fade-up" data-delay="0">
+        <div class="project-glow-border"></div>
+
+        <!-- Project Image -->
+        <div class="project-thumbnail">
+          <img
+            src="./images/clinic11.PNG"
+            alt="Simple Clinic Backend System"
+            class="thumb-real-img"
+            onerror="this.style.display='none';
+                     this.parentElement
+                         .querySelector('.thumb-fallback')
+                         .style.display='flex';"
+          />
+          <!-- Fallback if image missing -->
+          <div class="thumb-fallback backend-fallback">
+            <div class="thumb-mockup">
+              <div class="mockup-bar">
+                <span class="m-dot r"></span>
+                <span class="m-dot y"></span>
+                <span class="m-dot g"></span>
+                <span class="m-url">localhost:3000/api/clinic</span>
+              </div>
+              <div class="mockup-body">
+                <div class="mockup-code">
+                  <span class="mc-key">POST</span>
+                  <span class="mc-val">/auth/login → 200 OK</span>
+                </div>
+                <div class="mockup-line w80 blue"></div>
+                <div class="mockup-code">
+                  <span class="mc-key green">GET</span>
+                  <span class="mc-val">/patients/:id/history</span>
+                </div>
+                <div class="mockup-line w60 purple"></div>
+                <div class="mockup-code">
+                  <span class="mc-key" style="color:#f59e0b">PUT</span>
+                  <span class="mc-val">/patients/:id → 200</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Type badge -->
+          <div class="thumb-overlay">
+            <span class="thumb-type-badge backend-badge">
+              <i class="fas fa-server"></i> Backend
+            </span>
+          </div>
+        </div>
+
+        <!-- Card Header -->
+        <div class="project-header">
+          <div class="project-icon-wrap backend-project">
+            <i class="fas fa-hospital-user"></i>
+          </div>
+          <div class="project-meta">
+            <span class="project-date">
+              <i class="fas fa-calendar-alt"></i> 08 / 2025
+            </span>
+            <span class="project-type">Backend System</span>
+          </div>
+        </div>
+
+        <!-- Card Body -->
+        <div class="project-body">
+          <h3 class="project-title">Simple Clinic Backend System</h3>
+          <p class="project-desc">
+            Developed a comprehensive clinic management system featuring secure
+            JWT-based authentication, complete patient handling workflows,
+            medical history access controls with role-based permissions.
+            Architected with a strong focus on data security, scalability,
+            and maintainability.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Secure JWT Auth System</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Patient Record Management</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Medical History Access Control</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Scalable Data Architecture</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Footer -->
+        <div class="project-footer">
+          <div class="tech-tags">
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Express.js</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">JWT</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/abeer-atef/simple-clinic-backend"
+               class="proj-link github-only"
+               title="View on GitHub"
+               target="_blank"
+               rel="">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Project Card 2 ── -->
+      <div class="project-card" data-aos="fade-up" data-delay="150">
+        <div class="project-glow-border"></div>
+
+        <!-- Project Image -->
+        <div class="project-thumbnail">
+          <img
+            src="./images/bookies 1.PNG"
+            alt="Book Store Frontend Application"
+            class="thumb-real-img"
+            onerror="this.style.display='none';
+                     this.parentElement
+                         .querySelector('.thumb-fallback')
+                         .style.display='flex';"
+          />
+          <div class="thumb-fallback frontend-fallback">
+            <div class="thumb-mockup">
+              <div class="mockup-bar">
+                <span class="m-dot r"></span>
+                <span class="m-dot y"></span>
+                <span class="m-dot g"></span>
+                <span class="m-url">bookstore-app.html</span>
+              </div>
+              <div class="mockup-body frontend-body">
+                <div class="mockup-books-row">
+                  <div class="mini-book" style="background:#a855f7"></div>
+                  <div class="mini-book" style="background:#00d4ff"></div>
+                  <div class="mini-book" style="background:#f59e0b"></div>
+                </div>
+                <div class="mockup-line w90"></div>
+                <div class="mockup-line w60 purple"></div>
+                <div class="mockup-btn-row">
+                  <div class="mini-btn blue-btn">Add to Cart</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="thumb-overlay">
+            <span class="thumb-type-badge frontend-badge">
+              <i class="fas fa-desktop"></i> Frontend
+            </span>
+          </div>
+        </div>
+
+        <!-- Card Header -->
+        <div class="project-header">
+          <div class="project-icon-wrap frontend-project">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <div class="project-meta">
+            <span class="project-date">
+              <i class="fas fa-calendar-alt"></i> 03 / 2025
+            </span>
+            <span class="project-type">Frontend Application</span>
+          </div>
+        </div>
+
+        <!-- Card Body -->
+        <div class="project-body">
+          <h3 class="project-title">Book Store Frontend Application</h3>
+          <p class="project-desc">
+            Designed and built a fully responsive book store web application
+            featuring dynamic product listings, an interactive shopping cart
+            experience, and enhanced UX interactions. Emphasizes clean
+            aesthetic design principles and smooth user flows throughout.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Responsive UI Design</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Dynamic Product Listing</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Shopping Cart Functionality</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Enhanced UX Interactions</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Footer -->
+        <div class="project-footer">
+          <div class="tech-tags">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#"
+               class="proj-link github-only"
+               title="View on GitHub"
+               target="_blank"
+               rel="noopener noreferrer">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Project Card 3 ── -->
+      <div class="project-card" data-aos="fade-up" data-delay="300">
+        <div class="project-glow-border"></div>
+
+        <!-- Project Image -->
+        <div class="project-thumbnail">
+          <img
+            src="./images/mapping (1).PNG"
+            alt="Quora Platform Backend Logic Simulation"
+            class="thumb-real-img"
+            onerror="this.style.display='none';
+                     this.parentElement
+                         .querySelector('.thumb-fallback')
+                         .style.display='flex';"
+          />
+          <div class="thumb-fallback database-fallback">
+            <div class="thumb-mockup">
+              <div class="mockup-bar">
+                <span class="m-dot r"></span>
+                <span class="m-dot y"></span>
+                <span class="m-dot g"></span>
+                <span class="m-url">SQL Server — QuoraDB</span>
+              </div>
+              <div class="mockup-body">
+                <div class="mockup-code">
+                  <span class="mc-key yellow">SELECT</span>
+                  <span class="mc-val">* FROM Questions</span>
+                </div>
+                <div class="mockup-code">
+                  <span class="mc-key yellow">JOIN</span>
+                  <span class="mc-val">Users ON u.id</span>
+                </div>
+                <div class="mockup-line w80 yellow-line"></div>
+                <div class="mockup-code">
+                  <span class="mc-key green">EXEC</span>
+                  <span class="mc-val">GetPersonalFeed @UserID=1</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="thumb-overlay">
+            <span class="thumb-type-badge database-badge">
+              <i class="fas fa-database"></i> Database
+            </span>
+          </div>
+        </div>
+
+        <!-- Card Header -->
+        <div class="project-header">
+          <div class="project-icon-wrap database-project">
+            <i class="fas fa-comments"></i>
+          </div>
+          <div class="project-meta">
+            <span class="project-date">
+              <i class="fas fa-calendar-alt"></i> 09 / 2025
+            </span>
+            <span class="project-type">Database Engineering</span>
+          </div>
+        </div>
+
+        <!-- Card Body -->
+        <div class="project-body">
+          <h3 class="project-title">Quora Platform Backend Logic Simulation</h3>
+          <p class="project-desc">
+            Engineered an advanced SQL Server database system simulating
+            Quora's core backend logic. Features complex stored procedures,
+            personalized content feed algorithms, social interaction metrics
+            (likes/votes), follower relationship logic, advanced analytics
+            queries, and comprehensive role-based space management.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Complex Stored Procedures</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Personalized Feed Algorithm</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Social Interaction Metrics</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Role-Based Space Management</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Footer -->
+        <div class="project-footer">
+          <div class="tech-tags">
+            <span class="tech-tag">SQL Server</span>
+            <span class="tech-tag">T-SQL</span>
+            <span class="tech-tag">Stored Procedures</span>
+            <span class="tech-tag">Advanced Joins</span>
+            <span class="tech-tag">ERD</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/abeer-atef/qoura-simple-sql-project"
+               class="proj-link github-only"
+               title="View on GitHub"
+               target="_blank"
+               rel="noopener noreferrer">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /projects-grid -->
+  </div><!-- /container -->
+</section>
+
+  <!-- ========== ACHIEVEMENTS SECTION ========== -->
+  <section class="achievements" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Achieve<span class="highlight">ments</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="achievements-highlights">
+        <div class="achieve-stat" data-aos="zoom-in">
+          <div class="achieve-stat-number">99%</div>
+          <div class="achieve-stat-label">NTI MEAN Track Score</div>
+        </div>
+        <div class="achieve-divider"></div>
+        <div class="achieve-stat" data-aos="zoom-in" data-delay="200">
+          <div class="achieve-stat-number"><i class="fas fa-trophy"></i></div>
+          <div class="achieve-stat-label">DEPI .NET Acceptance</div>
+        </div>
+      </div>
+
+      <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!-- Certificate 1 -->
+          <div class="cert-card">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <div class="cert-logo-wrap">
+                <i class="fas fa-award"></i>
+              </div>
+              <div class="cert-org">NTI — National Telecom Institute</div>
+            </div>
+            <div class="cert-image-area">
+              <div class="cert-img-placeholder">
+                <img src="./images/NTI.png" alt="NTI Certificate" class="cert-img">
+                <span class="cert-img-sub">NTI MEAN Track</span>
+              </div>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">MEAN Stack Development</h3>
+              <div class="cert-score-wrap">
+                <div class="cert-score-bar">
+                  <div class="cert-score-fill" style="width: 99%;"></div>
+                </div>
+                <span class="cert-score-label">Score: <strong>99%</strong></span>
+              </div>
+              <div class="cert-badge">
+                <i class="fas fa-star"></i> Outstanding Achievement
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 2 -->
+          <div class="cert-card">
+            <div class="cert-glow"></div>
+            <div class="cert-header">
+              <div class="cert-logo-wrap depi">
+                <i class="fas fa-medal"></i>
+              </div>
+              <div class="cert-org">DEPI — Digital Egypt Pioneers Initiative</div>
+            </div>
+            <div class="cert-image-area">
+              <div class="cert-img-placeholder">
+                <img src="./images/depi.png" alt="DEPI Certificate" class="cert-img">
+                <span class="cert-img-sub">DEPI .NET Track</span>
+              </div>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">Full Stack .NET Development</h3>
+              <div class="cert-badge depi-badge">
+                <i class="fas fa-check-circle"></i> Accepted &amp; Enrolled
+              </div>
+              <p class="cert-desc">
+                Accepted into the prestigious Digital Egypt Pioneers Initiative Full Stack .NET track —
+                a nationally competitive program advancing Egypt's digital transformation.
+              </p>
+            </div>
+          </div>
+
+          <!-- Photo Evidence 1 -->
+          <div class="cert-card evidence-card">
+            <div class="cert-glow purple-glow"></div>
+            <div class="cert-header">
+              <div class="cert-logo-wrap photo-logo">
+                <i class="fas fa-camera"></i>
+              </div>
+              <div class="cert-org">Photo Evidence — NTI Score</div>
+            </div>
+            <div class="cert-image-area large-image-area">
+              <div class="cert-img-placeholder">
+                <i class="fas fa-image"></i>
+                <span>Supporting Photo</span>
+                <img src="./images/mean.PNG" alt="NTI Grade Screenshot" class="cert-img">
+                <span class="cert-img-sub">NTI Grade Screenshot</span>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Photo Evidence 2 -->
+          <div class="cert-card evidence-card">
+            <div class="cert-glow purple-glow"></div>
+            <div class="cert-header">
+              <div class="cert-logo-wrap photo-logo">
+                <i class="fas fa-camera"></i>
+              </div>
+              <div class="cert-org">Photo Evidence — DEPI Acceptance</div>
+            </div>
+            <div class="cert-image-area large-image-area">
+              <div class="cert-img-placeholder">
+                <i class="fas fa-image"></i>
+                <span>Supporting Photo</span>
+                <span class="cert-img-sub">DEPI Acceptance Letter</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-btn prev-btn" id="prevBtn">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="carousel-btn next-btn" id="nextBtn">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title contact-headline">LET'S WORK <span class="highlight">TOGETHER.</span></h2>
+        <div class="section-line"></div>
+        <p class="contact-subtext">
+          Open to opportunities, collaborations, and conversations. Drop me a message and I'll get back to you.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-form-wrap" data-aos="fade-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="name" name="name" placeholder="Jane Smith" required/>
+                <div class="input-glow"></div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrap">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="email" name="email" placeholder="jane@example.com" required/>
+                <div class="input-glow"></div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry"/>
+                <div class="input-glow"></div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap">
+                <i class="fas fa-message"></i>
+                <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                <div class="input-glow"></div>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-send">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+
+        <div class="contact-info-wrap" data-aos="fade-left">
+          <div class="contact-info-card">
+            <h3 class="contact-info-title">Connect With Me</h3>
+            <p class="contact-info-text">
+              Whether you have a project in mind, want to discuss tech, or just want to say hi —
+              I'm always up for a good conversation.
+            </p>
+
+            <div class="social-buttons">
+              <a href="https://www.linkedin.com/in/abeeratef" target="_blank" class="social-btn linkedin-btn">
+                <i class="fab fa-linkedin"></i>
+                <span>LinkedIn</span>
+                <div class="social-btn-glow"></div>
+              </a>
+              <a href="https://github.com/abeer-atef" target="_blank" class="social-btn github-btn">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+                <div class="social-btn-glow"></div>
+              </a>
+              <a href="mailto:abeer.atef.mohammed@gmail.com" class="social-btn email-btn">
+                <i class="fas fa-envelope"></i>
+                <span>Email</span>
+                <div class="social-btn-glow"></div>
+              </a>
+            </div>
+
+            <div class="availability-indicator">
+              <div class="avail-dot"></div>
+              <span>Available for freelance &amp; full-time roles</span>
+            </div>
+
+            <div class="contact-quote">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <p>"I'm here because I finally found where I belong."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">DEV</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">
+        &copy; 2026 — Designed &amp; Built with <span class="heart">♥</span> and a lot of <span class="code-tag">&lt;code/&gt;</span>
+      </p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
